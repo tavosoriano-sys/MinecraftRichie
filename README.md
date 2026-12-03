@@ -1,14 +1,11 @@
 # Ricardo cumple 9
 
-Invitación móvil y tarjeta PNG de 1080 × 1600. Se conserva la imagen del HTML proporcionado.
+Sitio de agradecimiento y datos del evento, publicado en https://tavosoriano-sys.github.io/MinecraftRichie/ .
 
-## Publicar
-En Settings → Pages, selecciona Deploy from a branch, rama main, carpeta /(root), y guarda. La URL esperada es https://tavosoriano-sys.github.io/MinecraftRichie/ . Espera a que GitHub confirme la publicación.
+Sábado 12 de diciembre de 2026, 15:00 (America/Mexico_City). Ubicación: https://maps.app.goo.gl/qZhvpAEDbZKpvYss6?g_st=iw
 
-## Confirmaciones
-El formulario abre WhatsApp a uno de tres contactos seleccionados: +52 55 5215 1188, +52 55 2529 4380 o +52 55 5215 2042 con nombre, respuesta y cantidad total de personas. El invitado debe pulsar Enviar. No se almacena una lista ni se confirma asistencia por abrir el chat. Las notificaciones dependen de la configuración de WhatsApp del receptor. No hay claves ni servicios de pago.
+La imagen incluye agradecimiento a quienes confirmaron hasta el 2 de diciembre. El formulario y los enlaces de confirmación por WhatsApp se retiraron. Se conservan la fecha, hora, ubicación y descarga de calendario.
 
-## Datos
-Datos del ejemplo: Ricardo, 9 años, 12 de diciembre a las 15:00, ubicación de Google Maps. Fecha y horario confirmados para 2026; zona America/Mexico_City. El calendario usa 21:00 UTC. Para cambiar datos, actualizar HTML, calendario y PNG. No publicar datos adicionales de menores.
+`minecraft-gracias-personajes.png` contiene la ilustración aprobada, creada con generación de imágenes a partir de referencias del avatar. `invitacion.png` contiene la misma versión actualizada para conservar el enlace compartido previamente. Las fotos originales de referencia no se publican.
 
-Comparte invitacion.png junto con la URL: una imagen por sí sola no contiene botones interactivos.
+GitHub Pages publica desde main, carpeta raíz. Los cambios a main actualizan el sitio.

@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#263b2b">
-<meta name="description" content="¡Ricardo cumple 9! Sábado 12 de diciembre de 2026, 3:00 p. m. Confirma tu asistencia por WhatsApp.">
+<meta name="description" content="¡Ricardo cumple 9! Sábado 12 de diciembre de 2026, 3:00 p. m. ¡Gracias por confirmar! Consulta los datos y la ubicación de la fiesta.">
 <meta property="og:title" content="¡Ricardo cumple 9!">
-<meta property="og:description" content="Te esperamos el 12 de diciembre a las 3:00 p. m. ¡Únete a la aventura!">
+<meta property="og:description" content="Te esperamos el 12 de diciembre a las 3:00 p. m. ¡Gracias por ser parte de la aventura!">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://tavosoriano-sys.github.io/MinecraftRichie/invitacion.png">
+<meta property="og:image" content="https://tavosoriano-sys.github.io/MinecraftRichie/minecraft-gracias-personajes.png">
 <meta property="og:url" content="https://tavosoriano-sys.github.io/MinecraftRichie/">
 <title>Ricardo cumple 9 | Invitación</title>
 <style>
@@ -77,6 +77,8 @@
   }
 
 .share{text-align:center}.share p{font:14px/1.6 Arial,sans-serif}.share button{background:#426b43;color:white}.calendar{display:block;margin:18px;color:#263b2b;font:14px Arial,sans-serif}a:focus-visible,button:focus-visible{outline:3px solid #b98224;outline-offset:4px}input,select{font-size:16px}button{min-height:48px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}button{transition:none}}
+.thanks{text-align:center;background:#edf1e5;border-block:1px solid var(--line)}.thanks h2{font-size:32px;margin:14px 0;color:var(--forest)}.thanks p{max-width:520px;margin:12px auto;font:16px/1.8 Arial,sans-serif;color:#4c6046}.thanks-seal{display:inline-block;margin-top:12px;padding:12px 15px;border:1px solid #aab995;font:700 11px/1.6 Arial,sans-serif;letter-spacing:1px;color:#3c5e35}.minecraft-art{max-width:470px;height:350px}.intro p,.location p{font-size:16px}@media(max-width:560px){.minecraft-art{height:300px}.thanks h2{font-size:28px}.thanks-seal{font-size:10px}}
+.minecraft-art{height:auto!important;max-width:470px}.minecraft-art img{height:auto;object-fit:contain}
 </style>
 </head>
 <body>
@@ -84,43 +86,23 @@
   <article class="invite">
     <div class="topline"></div>
     <header class="hero">
-      <div class="eyebrow">Una aventura está por comenzar</div>
+      <div class="eyebrow">¡Nuestra aventura ya tiene equipo!</div>
       <h1>¡RICARDO<br>CUMPLE 9!</h1>
-      <p class="subtitle">Prepara tu inventario, afila tu espada<br>y ven a celebrar conmigo.</p>
-      <div class="minecraft-art"><img src="minecraft.jpg" alt="Escena de Minecraft con Steve, bloques y vegetación"></div>
+      <p class="subtitle">¡Gracias por acompañarme en esta aventura!<br>Nos vemos para desbloquear el nivel 9.</p>
+      <div class="minecraft-art"><img src="minecraft-gracias-personajes.png" alt="¡Gracias por confirmar! Gracias a todos los que confirmaron su asistencia hasta el 2 de diciembre. ¡Nos vemos para celebrar el nivel 9 de Ricardo! Un niño estilo Minecraft celebra sus 9 años con Steve, un zombi, un Enderman, un Creeper, un esqueleto y animales del juego detrás."></div>
     </header>
 
     <section class="section intro">
-      <p>¡Estás invitado a mi mundo! Ven a pasar una tarde llena de juegos, sorpresas y mucha diversión. ¡No faltes!</p>
+      <p>Ya casi llega el gran día. Prepara tu inventario para una tarde de juegos, sorpresas y mucha diversión. ¡Nos vemos en la fiesta!</p>
       <div class="details">
         <div class="detail"><span class="icon">📅</span><small>Fecha</small><strong>Sábado<br>12 de diciembre de 2026</strong></div>
         <div class="detail"><span class="icon">🕒</span><small>Hora</small><strong>3:00<br>de la tarde</strong></div>
         <div class="detail"><span class="icon">🎂</span><small>Nivel</small><strong>¡9 años!</strong></div>
       </div>
-      <div class="divider">Guarda tu lugar en la partida</div>
+      <div class="divider">La aventura nos espera</div>
     </section>
 
-    <section class="section rsvp" id="confirmar">
-      <div class="eyebrow">Confirmación de asistencia</div>
-      <h2>¿Te unes a la aventura?</h2>
-      <p>Déjame saber si podrás venir. Completa tus datos y se abrirá WhatsApp. Pulsa «Enviar» en el chat para que recibamos tu respuesta.</p>
-      <form class="form" onsubmit="event.preventDefault();sendRSVP(true)">
-        <label for="guest">Tu nombre</label>
-        <input id="guest" type="text" maxlength="60" placeholder="¿Quién nos acompaña?" autocomplete="name" required>
-        <label for="count">¿Cuántas personas asistirán?</label>
-        <select id="count">
-          <option value="1">1 persona</option><option value="2">2 personas</option>
-          <option value="3">3 personas</option><option value="4">4 personas</option>
-          <option value="5">5 personas</option><option value="6">6 personas</option>
-          <option value="7">7 personas</option><option value="8">8 personas</option>
-        </select>
-        <label for="recipient">¿A quién envías tu confirmación?</label><select id="recipient"><option value="525552151188">Araceli Azamar</option><option value="525525294380">Jaydy Soriano</option><option value="525552152042">Octavio Soriano</option></select><p style="margin-top:10px">Elige un contacto. Tu respuesta llegará a ese número cuando pulses Enviar en WhatsApp.</p><div class="buttons">
-          <button class="yes" type="button" onclick="sendRSVP(true)">✓ ¡Sí, ahí estaré!</button>
-          <button class="no" type="button" onclick="sendRSVP(false)">No podré asistir</button>
-        </div>
-      </form>
-      <p id="status" role="status" aria-live="polite"></p>
-    </section>
+    
 
     <section class="section location">
       <div class="eyebrow">Punto de encuentro</div>
@@ -133,30 +115,9 @@
       <strong>¡Gracias por ser parte de mi mundo!</strong>
       <span>RICARDO · NIVEL 9 DESBLOQUEADO</span>
     </footer>
-    <div class="section share"><a class="maplink" href="invitacion.png" download="Ricardo-cumple-9.png">↓ Descargar invitación como imagen</a><p>Comparte la imagen y el enlace para que tus invitados puedan confirmar.</p><button type="button" onclick="shareInvite()">Compartir invitación</button><a class="calendar" href="cumple-ricardo.ics" download>Agregar al calendario</a></div><div class="pixel-dots"></div>
+    <div class="section share"><a class="maplink" href="cumple-ricardo.ics" download>Agregar al calendario</a></div><div class="pixel-dots"></div>
   </article>
 </main>
-<script>
-function sendRSVP(going){
-  const name = document.getElementById('guest').value.trim();
-  const count = document.getElementById('count').value;
-  if(!name){
-    document.getElementById('guest').focus();
-    document.getElementById('status').textContent='Escribe tu nombre para continuar.';
-    return;
-  }
-  const message = going
-    ? `¡Hola! Soy ${name} 🎮⛏️. Confirmo mi entrada al mundo de Ricardo: somos ${count} ${count === '1' ? 'invitado en total' : 'invitados en total'}. ¡Inventario listo para desbloquear el nivel 9! Nos vemos en la fiesta el 12 de diciembre. 🟩🎂`
-    : `¡Hola! Soy ${name}. Muchas gracias por la invitación al cumpleaños de Ricardo, pero esta vez no podré asistir. ¡Espero que la pase increíble!`;
-  document.getElementById('status').textContent='Pulsa Enviar en WhatsApp para completar tu respuesta.';
-  window.location.href='https://wa.me/'+document.getElementById('recipient').value+'?text=' + encodeURIComponent(message);
-}
-async function shareInvite(){
- const url=location.protocol.startsWith('http')?location.href.split('#')[0]:'https://tavosoriano-sys.github.io/MinecraftRichie/';
- const text='¡Ricardo cumple 9! 🎮 Te esperamos el sábado 12 de diciembre a las 3:00 p. m. Confirma aquí:';
- if(navigator.share){try{await navigator.share({title:'¡Ricardo cumple 9!',text,url});}catch(e){if(e.name!=='AbortError')location.href='https://wa.me/?text='+encodeURIComponent(text+' '+url);}}
- else location.href='https://wa.me/?text='+encodeURIComponent(text+' '+url);
-}
-</script>
+
 </body>
 </html>
